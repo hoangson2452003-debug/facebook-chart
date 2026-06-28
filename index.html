@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hình 2.5 - Đánh giá CSKH Facebook</title>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+body{
+    margin:0;
+    padding:40px;
+    font-family:"Times New Roman",serif;
+    background:#ffffff;
+}
+
+.container{
+
+    width:900px;
+
+    margin:auto;
+
+}
+
+h2{
+
+    text-align:center;
+
+    margin-bottom:5px;
+
+    font-size:24px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    font-style:italic;
+
+    margin-bottom:25px;
+
+}
+
+.note{
+
+    text-align:center;
+
+    margin-top:20px;
+
+    font-style:italic;
+
+    font-size:15px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>
+Hình 2.5. Đánh giá của khách hàng về hoạt động CSKH trên Facebook
+</h2>
+
+<div class="subtitle">
+(n = 80 khách hàng)
+</div>
+
+<canvas id="facebookChart"></canvas>
+
+<div class="note">
+Nguồn: Khảo sát minh họa của tác giả.
+</div>
+
+</div>
+
+<script>
+
+const ctx=document.getElementById("facebookChart");
+
+new Chart(ctx,{
+
+type:"bar",
+
+data:{
+
+labels:[
+
+"Fanpage dễ tiếp cận",
+
+"Tốc độ phản hồi",
+
+"Nội dung tư vấn",
+
+"Thái độ nhân viên",
+
+"Xử lý yêu cầu"
+
+],
+
+datasets:[{
+
+label:"Điểm trung bình",
+
+data:[4.28,4.12,4.25,4.41,4.08],
+
+backgroundColor:"#4472C4",
+
+borderColor:"#2F5597",
+
+borderWidth:1,
+
+borderRadius:6,
+
+barPercentage:0.6,
+
+categoryPercentage:0.7
+
+}]
+
+},
+
+options:{
+
+responsive:true,
+
+plugins:{
+
+legend:{
+
+display:false
+
+}
+
+},
+
+scales:{
+
+y:{
+
+beginAtZero:true,
+
+min:0,
+
+max:5,
+
+ticks:{
+
+stepSize:0.5
+
+},
+
+title:{
+
+display:true,
+
+text:"Điểm trung bình"
+
+},
+
+grid:{
+
+color:"#dddddd"
+
+}
+
+},
+
+x:{
+
+title:{
+
+display:true,
+
+text:"Tiêu chí đánh giá"
+
+},
+
+grid:{
+
+display:false
+
+}
+
+}
+
+}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
